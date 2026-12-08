@@ -1933,5 +1933,20 @@
     "sellingPrice": "0",
     "size": "36, 38, 42",
     "active": true
+  },
+  {
+    "tags": [
+      "men",
+      "jodhpuri"
+    ],
+    "img": "img/collections/the-royal-rajwada-jodhapuri.webp",
+    "alt": "IndoWestern, Sherwani, Designer Ethnic, Groomwear, Traditional, Wedding, Festive, Luxury, Handcrafted, Elegant, Stylish, Classic, Modern, koti kurta, jodhapuri, golden outfit, groom",
+    "reelUrl": "https://www.instagram.com/reel/DgpimxPB-Pv/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "title": "The Royal Rajwada jodhapuri",
+    "desc": "A masterpiece of royal elegance, featuring intricate golden embroidery, rich green floral detailing, and a luxurious ivory-white base. Designed to bring timeless Maharaja charm and regal sophistication to your wedding look.",
+    "price": "₹5999/-",
+    "sellingPrice": "0",
+    "size": "36, 40",
+    "active": true
   }
 ]
