@@ -79,6 +79,21 @@
       "men",
       "indowestern"
     ],
+    "img": "img/collections/the-black-legacy.webp",
+    "alt": "IndoWestern, Sherwani, Designer Ethnic, Groomwear, Traditional, Wedding, Festive, Luxury, Handcrafted, Elegant, Stylish, Classic, Modern, koti kurta, jodhapuri, golden outfit, groom",
+    "reelUrl": "https://www.instagram.com/reel/DhAtOjLJYEM/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "title": "The Black Legacy",
+    "desc": "A timeless blend of royal elegance and modern sophistication, featuring striking geometric detailing and a bold black silhouette that defines the ultimate statement of luxury.",
+    "price": "₹3999/-",
+    "sellingPrice": "0",
+    "size": "34, 38, 40",
+    "active": true
+  },
+  {
+    "tags": [
+      "men",
+      "indowestern"
+    ],
     "img": "img/collections/the-ivory-dynasty.webp",
     "alt": "IndoWestern, Sherwani, Designer Ethnic, Groomwear, Traditional, Wedding, Festive, Luxury, Handcrafted, Elegant, Stylish, Classic, Modern, koti kurta, jodhapuri, golden outfit, groom",
     "reelUrl": "https://www.instagram.com/reel/Dgz1x6Ph_1G/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
@@ -1779,10 +1794,10 @@
     "reelUrl": "",
     "title": "Elegant Mehndi Lehenga",
     "desc": "An elegant olive-green lehenga choli featuring intricate all-over jardosi hand work and floral motifs, paired beautifully with a matching sheer dupatta.",
-    "price": "4999/-",
+    "price": "₹4999/-",
     "sellingPrice": "0",
     "size": "free",
-    "active": false
+    "active": true
   },
   {
     "tags": [
