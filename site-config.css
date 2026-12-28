@@ -1,0 +1,10 @@
+/* Rental price visibility across the website.
+   Set to none to hide, or block to show rental prices. */
+:root {
+  --rental-price-display: none;
+}
+
+.collection-price,
+.rental-price {
+  display: var(--rental-price-display) !important;
+}

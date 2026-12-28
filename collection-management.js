@@ -439,7 +439,7 @@
         <div class="card-content">
           <h4 class="card-title">${item.title}</h4>
           <p class="card-desc">${item.desc}</p>
-          ${item.price ? `<div class="card-price"><span>Rental Price:</span> ${item.price}</div>` : ''}
+          ${item.price ? `<div class="card-price rental-price"><span>Rental Price:</span> ${item.price}</div>` : ''}
             ${isVisibleSize(item.size) ? `<div class="card-size"><span>Sizes:</span> ${item.size}</div>` : ''}
             ${isVisibleSellingPrice(item.sellingPrice) ? `<div class="card-price card-selling-price"><span>Selling Price:</span> ${item.sellingPrice}</div>` : ''}
           <div class="card-path"><small><i class="fas fa-folder"></i> ${item.img}</small></div>

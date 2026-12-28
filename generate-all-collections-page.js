@@ -301,7 +301,7 @@ function homepageCard(item, index) {
               <div style="padding:8px 0;">
                 <h3 style="margin:0 0 8px; font-size:18px; color:#333;">${esc(title)}</h3>
                 <p style="margin:0 0 8px; color:#666; font-size:14px;">${esc(desc)}</p>
-                <div style="font-weight:bold; color:#8b1538; font-size:16px;"><span style="color:#666; font-weight:600;">Rent:</span> ${esc(price)}</div>
+                <div class="rental-price" style="font-weight:bold; color:#8b1538; font-size:16px;"><span style="color:#666; font-weight:600;">Rent:</span> ${esc(price)}</div>
                 ${sizeHtml}
                 ${sellingPriceHtml}
                 <div style="margin-top:10px; color:#8b1538; font-weight:700;">View Product Details <i class="fas fa-arrow-right" aria-hidden="true" style="margin-left:4px;"></i></div>
@@ -680,7 +680,7 @@ function productPage(item) {
             <p class="product-desc">${esc(desc)}</p>
             <div class="product-tags">${tags.map((tag) => `<span>${esc(tag)}</span>`).join('')}</div>
             <div class="product-facts">
-              <p><span>Rent</span>${esc(price)}</p>
+              <p class="rental-price"><span>Rent</span>${esc(price)}</p>
               ${sizeHtml}
               ${sellingPriceHtml}
             </div>
