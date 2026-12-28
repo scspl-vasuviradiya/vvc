@@ -363,7 +363,7 @@
     const gender = genderEl.value;
     const category = categoryEl.value;
 
-    if (!title || !price || !desc || !alt || !gender || !category){
+    if (!title || !desc || !alt || !gender || !category){
       showToast('Please fill all required fields', 'error');
       return null;
     }
@@ -439,7 +439,7 @@
         <div class="card-content">
           <h4 class="card-title">${item.title}</h4>
           <p class="card-desc">${item.desc}</p>
-          <div class="card-price"><span>Rental Price:</span> ${item.price}</div>
+          ${item.price ? `<div class="card-price"><span>Rental Price:</span> ${item.price}</div>` : ''}
             ${isVisibleSize(item.size) ? `<div class="card-size"><span>Sizes:</span> ${item.size}</div>` : ''}
             ${isVisibleSellingPrice(item.sellingPrice) ? `<div class="card-price card-selling-price"><span>Selling Price:</span> ${item.sellingPrice}</div>` : ''}
           <div class="card-path"><small><i class="fas fa-folder"></i> ${item.img}</small></div>
@@ -479,7 +479,7 @@
     formTitle.textContent = 'Edit Collection';
 
     titleEl.value = item.title;
-    priceEl.value = item.price;
+    priceEl.value = item.price || '';
     sellingPriceEl.value = item.sellingPrice || '0';
     if (sizesEl) sizesEl.value = (item.size && String(item.size) !== '0') ? item.size : '';
     descEl.value = item.desc;
