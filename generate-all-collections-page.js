@@ -287,7 +287,7 @@ function homepageCard(item, index) {
     ? `<div style="font-weight:600; color:#333; font-size:14px; margin-top:4px;"><span style="color:#666; font-weight:600;">Sizes:</span> ${esc(item.size)}</div>`
     : '';
   const sellingPriceHtml = isVisibleValue(item.sellingPrice)
-    ? `<div style="font-weight:bold; color:#047857; font-size:16px; margin-top:4px;"><span style="color:#666; font-weight:600;">Selling Price:</span> ${esc(cleanText(item.sellingPrice))}</div>`
+    ? `<div class="selling-price" style="font-weight:bold; color:#047857; font-size:16px; margin-top:4px;"><span style="color:#666; font-weight:600;">Selling Price:</span> ${esc(cleanText(item.sellingPrice))}</div>`
     : '';
   const reelHtml = item.reelUrl
     ? `<div style="margin-top:8px;"><a href="${esc(item.reelUrl)}" target="_blank" rel="noopener" aria-label="Watch Reel" style="color:#E1306C; text-decoration:none; font-weight:600;"><i class="fab fa-instagram" aria-hidden="true" style="margin-right:6px;"></i>Watch Reel</a></div>`
@@ -423,7 +423,7 @@ function productPage(item) {
   const sellingPrice = cleanText(item.sellingPrice || '');
   const tags = (item.tags || []).map((tag) => normalizeText(tag)).filter(Boolean);
   const sizeHtml = isVisibleValue(item.size) ? `<p><span>Sizes</span>${esc(item.size)}</p>` : '';
-  const sellingPriceHtml = isVisibleValue(sellingPrice) ? `<p><span>Selling Price</span>${esc(sellingPrice)}</p>` : '';
+  const sellingPriceHtml = isVisibleValue(sellingPrice) ? `<p class="selling-price"><span>Selling Price</span>${esc(sellingPrice)}</p>` : '';
   const reelHtml = item.reelUrl ? `<a class="btn btn-outline" href="${esc(item.reelUrl)}" target="_blank" rel="noopener"><i class="fab fa-instagram"></i><span>Watch Reel</span></a>` : '';
   const related = relatedItems(item);
   const canonicalUrl = productUrl(item);
