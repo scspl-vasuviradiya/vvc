@@ -1978,5 +1978,20 @@
     "sellingPrice": "0",
     "size": "36, 40",
     "active": true
+  },
+  {
+    "tags": [
+      "men",
+      "jodhpuri"
+    ],
+    "img": "img/collections/the-maharaja-legacy.webp",
+    "alt": "IndoWestern, Sherwani, Designer Ethnic, Groomwear, Traditional, Wedding, Festive, Luxury, Handcrafted, Elegant, Stylish, Classic, Modern, koti kurta, jodhapuri, golden outfit, groom",
+    "reelUrl": "https://www.instagram.com/reel/DhadrMApA7e/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+    "title": "The Maharaja Legacy",
+    "desc": "A royal expression of elegance, featuring a rich burnt-orange shade adorned with exquisite golden floral embroidery. Blending timeless heritage with modern sophistication, this masterpiece brings a majestic Maharaja charm to every groom's special occasion.",
+    "price": "₹4999/-",
+    "sellingPrice": "0",
+    "size": "38, 40, 42, 44",
+    "active": true
   }
 ]
